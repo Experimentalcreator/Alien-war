@@ -2,7 +2,7 @@
 
 Un jeu d'aventure, d'énigmes et de combat en 3D développé avec **Godot Engine 3.6** et **Blender 3.3.21**.
 
-> **Jouer en ligne :** [Cliquez ici pour lancer le jeu dans votre navigateur](https://experimentalcreator.github.io/Alien-war/docs/) 
+> **Jouer en ligne :** [Cliquez ici pour lancer le jeu dans votre navigateur](https://experimentalcreator.github.io/Alien-war/) 
 
 ---
 
